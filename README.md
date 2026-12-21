@@ -6,7 +6,7 @@
 
 Disha is an open-source intelligent counselling pipeline and interactive portal designed to help JEE Main and Advanced aspirants navigate the complex JoSAA/CSAB seat allocation process. By inputting their ranks, gender, home state, and career aspirations, students receive a personalized, mathematically backed list of eligible college and branch options. Unlike static PDF cutoff tables, Disha groups recommendations into intuitive categories (Safe, Target, and Dream—referred to as Reach in backend models and API payloads), calculates the statistical probability of admission based on historical round-wise volatility, and aligns choices with the student's career interests.
 
-**Live Application**: [jee-college-finder-utmt-asov.onrender.com](https://jee-college-finder-utmt-asov.onrender.com/)
+**Live Application**: [utmt.org/disha](https://www.utmt.org/disha/) · **API host** (may take ~30s to wake up on first visit): [jee-college-finder-utmt-asov.onrender.com](https://jee-college-finder-utmt-asov.onrender.com/)
 
 On the technical side, **Disha** is built as a unified **FastAPI** application in Python. The backend runs a full recommendation pipeline utilizing:
 *   **2025 Merged Dataset**: Loads **12,143 cutoff rows** (all reservation categories: OPEN, OBC-NCL, SC, ST, EWS, and PwD variants) at startup from `josaa_merged_2025.csv` — cached in memory for sub-millisecond responses.
